@@ -5,7 +5,8 @@
       "$HOME/.claude-work",
       "$HOME/portable-dotfiles/claude/.claude-work"
     ],
-    "deny": ["$HOME/.claude-personal", "$HOME/.claude"]
+    "deny": ["$HOME/.claude-personal", "$HOME/.claude"],
+    "unix_socket_dir_bind": ["$HOME/.claude-work/tmp/claude-$UID"]
   },
   "environment": {
     "set_vars": {
