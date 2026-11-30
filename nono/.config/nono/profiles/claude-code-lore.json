@@ -25,5 +25,6 @@
       "docs.claude.com",
       "platform.claude.com"
     ]
-  }
+  },
+  "unsafe_macos_seatbelt_rules": ["(allow device-microphone)"]
 }

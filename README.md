@@ -46,6 +46,11 @@ Claude Code, and Crush.
 `~/lore-patterns`, the pattern repository that lore commits to when an agent
 submits a pattern. Change the path if your pattern repository lives elsewhere.
 
+`claude-code-lore.json` also allows microphone input on macOS, which Claude
+Code's `/voice` dictation needs. Without it the sandbox does not report an
+error: recording succeeds but captures only silence. Remove the rule if you do
+not use voice input.
+
 ### nono Packages
 
 The agent profiles here extend profiles supplied by nono packages, so install
