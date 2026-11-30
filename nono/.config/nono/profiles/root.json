@@ -140,6 +140,8 @@
     "allow_domain": [
       "aw-tools.github.io",
       "aw.tools",
+      "dsql.eu-west-1.api.aws",
+      "*.dsql.eu-west-1.on.aws",
       "docs.brew.sh",
       "*.claude.site",
       "claude.site",
