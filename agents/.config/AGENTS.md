@@ -152,7 +152,10 @@ than as analysis for me to decide. Drafts are allowed when requested; keep them
 unpublished until I approve the exact content and destination. An ask to approve
 something posted or sent for me ends with that exact payload in a fenced block
 and its destination; a path, line reference or paraphrase doesn't count, and an
-edited payload is shown again in full at the next ask.
+edited payload is shown again in full at the next ask. The fence carries no
+language tag: `text` and other unhighlighted tags render as plain output in the
+terminal and get lost in scrollback, while `markdown` renders the formatting and
+hides the literal asterisks and backticks.
 
 - **What you post for me is my authorship.** Never "my review" or "my finding";
   say "the review" or "your review". Proposing an option is yours; the decision
