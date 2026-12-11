@@ -187,6 +187,7 @@
       "www.npmjs.com",
       "pypi.org",
       "files.pythonhosted.org",
+      "*.pytorch.org",
       "*.snapcraft.io",
       "snapcraft.io",
       "static.rust-lang.org",
