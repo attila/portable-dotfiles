@@ -48,8 +48,10 @@ could not do.
   exempt.
 - Never read shell history, credentials, keychains, browser data or unrelated
   dotfiles.
-- If the sandbox blocks something the task doesn't need, say so in a line and
-  carry on, whatever its hook demands.
+- If `NONO_CAP_FILE` is set, you run inside the nono sandbox: read "Operation
+  not permitted" as a likely denial and check with
+  `nono why --self --path <path> --op read` (or `write`). If the task doesn't
+  need the path, say so in a line and carry on; if it does, show me the result.
 
 ## Changes
 
