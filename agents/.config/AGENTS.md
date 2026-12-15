@@ -86,13 +86,6 @@ could not do.
   to follow-up work.
 - Keep what I tell you about people, roles and politics out of every artefact;
   ask if unsure.
-- PR reviews are inline comments only; leave the body empty. Reply to reviewers
-  with `Thanks, fixed in <raw commit URL>` and at most a short reason; ask me
-  how to word deferrals.
-- Review others' PRs with several reviewer roles, checked against the PR body
-  and ticket; a light pass is fine for my own work in progress.
-- Approval to edit my PR body covers its stale lines too; name them, and ask
-  again if the meaning changes.
 
 ## Talking to me
 
@@ -127,7 +120,7 @@ could not do.
 
 - Proposing a library, framework or toolchain needs 5+ named public adopters,
   the real alternatives with tradeoffs, and how it survives announced stack
-  changes. In reviews, raise a new tool's strategic points as `**question:**`.
+  changes.
 - Throwaway files go in the repo's `./tmp/`, never `.git/` or system `/tmp`.
 - Worktrees go in a sibling `../<repo>.<suffix>/`, never nested or under
   `~/.claude/`, where `proto` breaks. Install the repo's pre-commit hooks in a
