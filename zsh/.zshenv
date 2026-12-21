@@ -23,6 +23,9 @@ export HIST_IGNORE_DUPS=true
 # Homebrew
 export HOMEBREW_NO_UPGRADE_AUTO_UPDATES_CASKS=1
 
+# cmux CLI: no Sentry crash reports. The app's own telemetry is off in cmux.json.
+export CMUX_CLI_SENTRY_DISABLED=1
+
 # Proto
 export PROTO_HOME="$HOME/.proto"
 # proto's offline probe uses raw TCP checks that fail in nono's proxy-only

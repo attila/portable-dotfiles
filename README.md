@@ -13,6 +13,7 @@ edits, support requests, and feature requests are not accepted.
 | `agents`        | Shared agent instructions exposed through Codex and Claude module links.                                        |
 | `bin`           | Small user commands, including NVMe snapshot trend reporting.                                                   |
 | `claude`        | [Claude Code](https://code.claude.com/docs/en/overview) instruction link pointing at the shared agent guidance. |
+| `cmux`          | [cmux](https://github.com/manaflow-ai/cmux) terminal settings, with anonymous telemetry turned off.             |
 | `codex`         | [Codex](https://github.com/openai/codex) instruction link plus the defaults each Codex home is seeded from.     |
 | `dprint`        | [dprint](https://dprint.dev/) formatter configuration used by the repository.                                   |
 | `ghostty`       | [Ghostty](https://ghostty.org/) terminal settings.                                                              |
@@ -296,6 +297,7 @@ Install GNU Stow, then stow the modules you want from the repository root.
 
 ```sh
 brew bundle
+stow cmux
 stow ghostty
 stow git
 stow bin
