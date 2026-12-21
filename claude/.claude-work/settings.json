@@ -1,6 +1,12 @@
 {
   "outputStyle": "Concise",
   "hooks": {
+    "SessionStart": [{
+      "hooks": [{
+        "type": "command",
+        "command": "$HOME/.config/claude/cmux-file-paths.sh"
+      }]
+    }],
     "PreToolUse": [{
       "matcher": "AskUserQuestion",
       "hooks": [{
