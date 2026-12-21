@@ -1,3 +1,8 @@
+# Every `nono run` below must keep the `PATH="$(_path_without_cmux_shims)"` prefix.
+_path_without_cmux_shims() {
+    print -rn -- "${(j.:.)${(@)${(@s.:.)PATH}:#*/cmux-cli-shims(|/*)}}"
+}
+
 # Usage: <alias> [nono args...] -- [agent args...]
 _nono_claude() {
     local profile="$1" config_dir="$2"; shift 2
@@ -10,7 +15,7 @@ _nono_claude() {
         if [[ "$1" == -- ]]; then shift; agent_args=("$@"); break; fi
         nono_args+=("$1"); shift
     done
-    CLAUDE_CONFIG_DIR="$config_dir" nono run --allow-cwd --profile "$profile" \
+    CLAUDE_CONFIG_DIR="$config_dir" PATH="$(_path_without_cmux_shims)" nono run --allow-cwd --profile "$profile" \
         "${nono_args[@]}" -- claude "${agent_args[@]}"
 }
 
@@ -26,7 +31,7 @@ _nono_codex() {
         nono_args+=("$1"); shift
     done
     # nono provides the sandbox boundary; Codex must not nest its own sandbox.
-    CODEX_HOME="$codex_home" nono run --allow-cwd --profile "$profile" \
+    CODEX_HOME="$codex_home" PATH="$(_path_without_cmux_shims)" nono run --allow-cwd --profile "$profile" \
         "${nono_args[@]}" -- codex --dangerously-bypass-approvals-and-sandbox \
         --no-daemon \
         "${agent_args[@]}"

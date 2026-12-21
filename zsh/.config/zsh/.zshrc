@@ -43,6 +43,9 @@ elif (( $+functions[antidote] )); then
     antidote load
 fi
 
+# Must follow the plugin load, which sets noclobber.
+setopt append_create
+
 # Load optional local aliases when present.
 aliases_file=${ZDOTDIR:-${HOME}/.config/zsh}/.aliases
 if [[ -r $aliases_file ]]; then

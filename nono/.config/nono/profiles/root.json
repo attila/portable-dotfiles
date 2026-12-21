@@ -3,6 +3,7 @@
     "allow_vars": [
       "CARGO_HOME",
       "CLICOLOR",
+      "CMUX_SURFACE_ID",
       "COLORTERM",
       "COMMAND_MODE",
       "COREPACK_*",
