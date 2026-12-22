@@ -9,6 +9,15 @@ else
     zstyle ':zephyr:plugin:prompt' theme default
 fi
 
+# Not redundant with path=() in .zshenv: path_helper and Zephyr's environment
+# plugin both run later and would put Homebrew ahead of ~/.cargo/bin.
+# Rustup stays before ~/.cargo/bin so toolchain pins are respected.
+zstyle ':zephyr:plugin:environment' prepath \
+    $HOME/{,s}bin(N) \
+    $HOME/.local/{,s}bin(N) \
+    /opt/homebrew/opt/rustup/bin \
+    $HOME/.cargo/bin
+
 # fzf
 if command -v fzf >/dev/null 2>&1; then
     source <(fzf --zsh)
