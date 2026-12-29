@@ -31,6 +31,8 @@ export PROTO_HOME="$HOME/.proto"
 # proto's offline probe uses raw TCP checks that fail in nono's proxy-only
 # network mode; normal downloads still go through the proxy.
 export PROTO_OFFLINE=false
+export MOON_BUILTIN_REGISTRY_NAMESPACE=titon
+export PROTO_BUILTIN_REGISTRY_NAMESPACE=titon
 
 # Ensure path arrays do not contain duplicates.
 typeset -gU path fpath
