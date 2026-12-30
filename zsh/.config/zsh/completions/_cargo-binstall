@@ -1,0 +1,7 @@
+#compdef cargo-binstall
+(( $+commands[cargo-binstall] )) || return 1
+
+local script="$(cargo-binstall --completions zsh 2>/dev/null)"
+[[ $script == *'_cargo-binstall()'* ]] || return 1
+eval "$script"
+_cargo-binstall "$@"

@@ -1,0 +1,8 @@
+#compdef cargo
+(( $+commands[rustc] )) || return 1
+
+# Without RUSTUP_AUTO_INSTALL=0, Tab downloads a toolchain the project pins but
+# this machine lacks.
+local file="$(RUSTUP_AUTO_INSTALL=0 rustc --print sysroot 2>/dev/null)/share/zsh/site-functions/_cargo"
+[[ -r $file ]] || return 1
+source "$file"
