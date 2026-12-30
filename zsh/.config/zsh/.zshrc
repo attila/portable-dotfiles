@@ -37,7 +37,7 @@ if [[ -z ${HOMEBREW_PREFIX} ]]; then
     fi
 fi
 
-# Homebrew-generated completions must be discoverable before ez-compinit runs.
+# Homebrew-generated completions must be discoverable before compinit runs.
 fpath=("${HOMEBREW_PREFIX}/share/zsh/site-functions" $fpath)
 
 antidote_zsh="${HOMEBREW_PREFIX}/opt/antidote/share/antidote/antidote.zsh"
